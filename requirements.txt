@@ -1,0 +1,6 @@
+requests
+streamlit
+flask
+langchain
+langgraph
+langchain-groq
